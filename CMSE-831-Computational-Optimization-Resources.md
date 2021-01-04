@@ -1,4 +1,4 @@
-References on Optimization
+## References on Optimization
 
 * First-Order Methods in Optimization, Amir Beck (2017), SIAM
 * Numerical Linear Algebra, Trefethen and Bau (1997), SIAM
